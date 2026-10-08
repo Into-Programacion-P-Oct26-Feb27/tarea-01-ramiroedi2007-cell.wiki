@@ -133,10 +133,17 @@ Registre:
 Responda con sus propias palabras:
 
 1. ¿Cuál es el lenguaje más antiguo de los investigados?
+
 * Fortran 
+
 2. ¿Cuál es el lenguaje más reciente?
+
 * Ruby
+
 3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+
 * Porque reemplazar los sistemas gigantezcos que ya funcionan cuestan demasiado dinero
+
 4.¿Cómo comprobó que la información encontrada era confiable?
+
 * Gracias a las guías de cada programa de la web con su respectivo bibliografia
